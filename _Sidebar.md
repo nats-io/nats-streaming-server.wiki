@@ -1,5 +1,5 @@
 #### Resources
-* [NATS Roadmap](https://github.com/nats-io/roadmap/blob/master/ROADMAP.md)
+* [NATS Roadmap](https://github.com/nats-io/roadmap)
 * [Project Pages](https://github.com/nats-io/roadmap/wiki)
   * [nats-streaming-server/0.4.0](https://github.com/nats-io/nats-streaming-server/wiki/0.4.0-Milestone-Project-Page)
 
