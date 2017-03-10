@@ -1,6 +1,6 @@
 ![](https://raw.githubusercontent.com/nats-io/nats-site/master/src/img/large-logo.png)
 
-## NATS Streaming Project Planning
+## NATS Streaming Project Planning [DRAFT]
 
 The **NATS Streaming Project** uses an [Open-Source Planning Process](https://github.com/nats-io/roadmap/wiki/Open-Source-Planning-Process) to define the [NATS Roadmap](https://github.com/nats-io/roadmap) and the content of each [Milestone](https://github.com/nats-io/nats-streaming-server/milestones).
 
